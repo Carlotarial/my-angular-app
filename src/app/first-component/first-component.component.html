@@ -1,0 +1,15 @@
+<input [(ngModel)]="numero1" placeholder="Escribe el primero número." />
+<div>
+  <input [(ngModel)]="numero2" placeholder="Escribe el segundo número." />
+</div>
+
+<select [(ngModel)]="operacion">
+  <option value="+">Sumar</option>
+  <option value="-">Restar</option>
+  <option value="*">Multiplicar</option>
+  <option value="/">Dividir</option>
+</select>
+
+<button (click)="calcular()">Calcular</button>
+
+<p>Resultado: {{ r }}</p>
